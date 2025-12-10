@@ -6,12 +6,12 @@
 </head>
 <body>
 
-    <h1>7COM1076 – Cloud Emulation</h1>
+    <h1>7COM1076 – Task 2</h1>
 
     <fieldset>
         <legend>Student Information</legend>
-        <p>This page is a static HTML file used for the cloud emulation task.</p>
-        <p>Student ID: 24178668</p> 
+        <p>This page is a static HTML file used for Task 2 of Coursework.</p>
+        <p>Student ID: 24082328/p> 
     </fieldset>
 
 </body>
